@@ -1,0 +1,44 @@
+{
+	"name": "sofie-bot",
+	"version": "1.0.0",
+	"private": true,
+	"description": "A bot for helping out with collaboration on the the Sofie Automation Github org",
+	"author": "The Sofie Automation Team",
+	"license": "MIT",
+	"homepage": "https://github.com/Sofie-Automation/sofie-bot.git",
+	"keywords": [
+		"probot",
+		"github",
+		"probot-app"
+	],
+	"scripts": {
+		"build": "tsc",
+		"start": "probot run ./lib/index.js",
+		"test": "vitest"
+	},
+	"dependencies": {
+		"probot": "^13.4.5"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.2",
+		"@sofie-automation/code-standard-preset": "^3.2.1",
+		"@types/node": "^20.0.0",
+		"eslint": "^9.18.0",
+		"eslint-plugin-react": "^7.37.4",
+		"nock": "^14.0.5",
+		"prettier": "^3.4.2",
+		"rimraf": "^6.1.2",
+		"smee-client": "^2.0.0",
+		"typescript": "~5.7.3",
+		"vitest": "^2.0.0"
+	},
+	"prettier": "@sofie-automation/code-standard-preset/.prettierrc.json",
+	"overrides": {
+		"@types/pg": "8.15.1"
+	},
+	"engines": {
+		"node": ">= 18"
+	},
+	"type": "module",
+	"packageManager": "yarn@4.10.3"
+}
