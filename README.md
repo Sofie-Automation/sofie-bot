@@ -3,6 +3,7 @@
 This is a part of the [**Sofie** TV News Studio Automation System](https://github.com/Sofie-Automation/Sofie-TV-automation/).
 
 A bot for helping out with collaboration on the the Sofie Automation Github org
+test test
 
 ## Setup
 
